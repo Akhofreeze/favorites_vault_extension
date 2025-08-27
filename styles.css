@@ -1,0 +1,22 @@
+html[data-vault-ui-tweaker="on"] {
+  --vut-accent: #3b82f6;
+  --vut-bg: #0f172a08;
+  --vut-radius: 12px;
+  --vut-font: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+html[data-vault-ui-tweaker="on"] body {
+  font-family: var(--vut-font);
+}
+
+/* Styles des étoiles */
+.vut-star {
+  margin-left: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #facc15; /* jaune */
+  user-select: none;
+}
+.vut-star:hover {
+  transform: scale(1.2);
+}
